@@ -1,6 +1,6 @@
-/* CloudAcademy A3 Service Worker. The build replaces 834ec19c3ab4. */
+/* CloudAcademy A3 Service Worker. The build replaces d0b2eb10e55d. */
 const CACHE_PREFIX = "cloudacademy-a3-";
-const CACHE_NAME = `${CACHE_PREFIX}834ec19c3ab4`;
+const CACHE_NAME = `${CACHE_PREFIX}d0b2eb10e55d`;
 
 const PRECACHE_URLS = [
   "./",
