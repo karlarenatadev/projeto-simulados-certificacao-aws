@@ -11791,10 +11791,10 @@
     "explanation": "O S3 Transfer Acceleration utiliza os edge locations do CloudFront para acelerar uploads de dados de qualquer lugar do mundo. Combinado com uploads multipart, é a solução mais rápida e operacionalmente simples.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -11826,10 +11826,10 @@
     "explanation": "Amazon Athena é serverless e permite consultar dados diretamente no S3 usando SQL, sem necessidade de infraestrutura adicional ou movimentação de dados.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -11861,10 +11861,10 @@
     "explanation": "Para 70 TB de dados com requisito de mínima largura de banda de rede, o Snowball Edge é ideal: transfere dados fisicamente sem usar a internet.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -11896,10 +11896,10 @@
     "explanation": "O S3 File Gateway fornece acesso SMB com cache local para arquivos recentes, expandindo o armazenamento. A política de ciclo de vida S3 gerencia automaticamente a transição para Glacier Deep Archive.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -11931,10 +11931,10 @@
     "explanation": "CloudFront com múltiplas origens (S3 para estático e ALB para dinâmico) é a solução ideal para melhorar o desempenho global de ambos os tipos de conteúdo.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -11966,10 +11966,10 @@
     "explanation": "O EBS Fast Snapshot Restore elimina a latência de inicialização ao restaurar snapshots, fornecendo desempenho de E/S consistente imediatamente.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12001,10 +12001,10 @@
     "explanation": "O S3 Intelligent-Tiering move automaticamente os objetos entre camadas de acesso frequente e infrequente com base nos padrões de acesso reais, sem custos de recuperação e sem overhead operacional. É ideal para padrões de acesso imprevisíveis.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12036,10 +12036,10 @@
     "explanation": "O AWS Cost Explorer é a ferramenta nativa que oferece visualização de custos históricos, filtragem por serviço, conta e tags, além de previsões de gastos futuros, sem necessidade de infraestrutura adicional.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12071,10 +12071,10 @@
     "explanation": "O AWS Config avalia continuamente as configurações dos recursos da AWS contra regras de conformidade. Regras gerenciadas como s3-bucket-versioning-enabled e s3-bucket-server-side-encryption-enabled verificam buckets automaticamente. Integra-se com SNS para notificações.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12106,10 +12106,10 @@
     "explanation": "O Amazon S3 oferece hospedagem de sites estáticos com alta disponibilidade, escalabilidade automática e custo muito baixo. Não requer gerenciamento de servidores e é ideal para conteúdo estático.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12141,10 +12141,10 @@
     "explanation": "O AWS Config registra e avalia continuamente as configurações dos recursos, enquanto o CloudTrail registra todas as chamadas de API com detalhes de quem, quando e de onde. Juntos, fornecem auditoria completa de conformidade.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12179,10 +12179,10 @@
     "explanation": "O versionamento mantém versões anteriores dos objetos, permitindo recuperação após exclusão. O MFA Delete exige autenticação multifator para excluir versões de objetos, impedindo exclusões não autorizadas. Juntos, fornecem proteção robusta contra perda de dados.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12214,10 +12214,10 @@
     "explanation": "A política de ciclo de vida automatiza a transição do S3 Standard para o S3 Standard-IA após 30 dias. O S3 Standard-IA oferece menor custo para dados acessados com menos frequência, mantendo disponibilidade imediata quando necessário.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12249,10 +12249,10 @@
     "explanation": "A API ChangeMessageVisibility permite que o consumidor estenda dinamicamente o timeout de visibilidade de uma mensagem específica enquanto ela está sendo processada, evitando que seja entregue a outro consumidor antes do processamento ser concluído.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12284,10 +12284,10 @@
     "explanation": "O AWS Direct Connect fornece uma conexão dedicada e privada com largura de banda consistente. Uma VPN Site-to-Site como backup garante alta disponibilidade usando a internet como caminho de failover, sendo uma arquitetura de resiliência recomendada pela AWS.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12319,10 +12319,10 @@
     "explanation": "O ALB com verificações de integridade HTTP garante que o tráfego seja enviado apenas para instâncias saudáveis. O Auto Scaling adiciona e remove instâncias automaticamente com base na demanda, garantindo alta disponibilidade e elasticidade.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12354,10 +12354,10 @@
     "explanation": "A recuperação point-in-time (PITR) do DynamoDB permite restaurar a tabela para qualquer segundo nos últimos 35 dias, protegendo contra exclusão acidental e corrupção de dados sem necessidade de gerenciar backups manuais.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12389,10 +12389,10 @@
     "explanation": "O gateway VPC endpoint para o S3 permite que as instâncias EC2 em sub-redes privadas acessem o S3 sem trafegar pela internet, sem custo adicional de transferência de dados e sem necessidade de NAT Gateway. É a opção mais econômica.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12424,10 +12424,10 @@
     "explanation": "O AWS Direct Connect fornece uma conexão de rede dedicada e privada entre o data center on-premises e a AWS, com largura de banda consistente e baixa latência. É a solução ideal para transferências de grandes volumes de dados de forma contínua.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12459,10 +12459,10 @@
     "explanation": "O S3 Intelligent-Tiering otimiza custos para dados com acesso frequente. Políticas de ciclo de vida automatizam a transição para Glacier Flexible Retrieval (recuperação em até 12 horas) e Glacier Deep Archive para retenção de longo prazo, minimizando custos de armazenamento.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12494,10 +12494,10 @@
     "explanation": "O AWS Systems Manager Run Command permite executar comandos remotamente em instâncias EC2 de forma segura e gerenciada, sem necessidade de acesso SSH ou RDP. Suporta múltiplas contas e regiões através do Systems Manager.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12529,10 +12529,10 @@
     "explanation": "Para endpoints regionais do API Gateway, o certificado ACM deve estar na mesma região do endpoint. O nome de domínio personalizado é configurado no API Gateway e o Route 53 cria um registro A com alias apontando para o endpoint de domínio personalizado.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12564,10 +12564,10 @@
     "explanation": "O Kinesis Data Streams é ideal para ingestão de dados em tempo real com alta escalabilidade. O Kinesis Data Firehose entrega os dados automaticamente para o S3 e Redshift sem necessidade de código personalizado, sendo uma solução totalmente gerenciada.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12599,10 +12599,10 @@
     "explanation": "O AWS Secrets Manager foi projetado para armazenar, criptografar e rotacionar automaticamente credenciais de banco de dados. A integração nativa com o RDS facilita a rotação automática sem necessidade de código personalizado para o processo de rotação.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12634,10 +12634,10 @@
     "explanation": "A combinação de notificações de evento do S3 com AWS Lambda é a solução serverless ideal. O Lambda é acionado automaticamente quando um novo objeto é carregado no S3, processa a conversão e armazena o resultado sem necessidade de gerenciar servidores.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12669,10 +12669,10 @@
     "explanation": "O Amazon FSx for Windows File Server oferece armazenamento centralizado compatível com SMB e Active Directory. O FSx File Gateway fornece cache local em cada escritório para acesso de baixa latência, mantendo os dados centralizados na AWS.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12704,10 +12704,10 @@
     "explanation": "O Amazon Textract extrai texto e dados estruturados de documentos e imagens. O Amazon Comprehend Medical é um serviço de NLP especializado em identificar informações médicas como medicamentos, dosagens, diagnósticos e procedimentos.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12739,10 +12739,10 @@
     "explanation": "O Amazon RDS Proxy gerencia um pool de conexões e as compartilha entre as funções Lambda, reduzindo drasticamente o número de conexões diretas ao banco de dados. É a solução recomendada pela AWS para aplicações serverless com RDS.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12774,10 +12774,10 @@
     "explanation": "O recurso Requester Pays do S3 transfere os custos de download (transferência de dados e requisições) para a conta AWS do solicitante, em vez de cobrar o proprietário do bucket. É ideal para compartilhamento de grandes conjuntos de dados.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12809,10 +12809,10 @@
     "explanation": "O versionamento mantém todas as versões dos objetos, e o MFA Delete exige que um código MFA seja fornecido para excluir permanentemente versões de objetos. Isso protege contra exclusão acidental e contra credenciais comprometidas.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12844,10 +12844,10 @@
     "explanation": "Uma réplica de leitura do RDS permite direcionar consultas pesadas de relatórios para uma cópia do banco de dados, isolando a carga analítica do banco de dados principal e evitando degradação de desempenho do aplicativo de produção.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12882,10 +12882,10 @@
     "explanation": "O gateway VPC endpoint para o S3 mantém o tráfego dentro da rede AWS sem custos adicionais de transferência. A política de bucket com a condição aws:sourceVpce garante que o bucket aceite conexões somente originadas do VPC endpoint da empresa.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12917,10 +12917,10 @@
     "explanation": "A clonagem do Aurora usa o protocolo copy-on-write, criando uma cópia quase instantânea do banco de dados sem impactar o desempenho de produção e sem duplicar o armazenamento inicialmente. É a forma mais rápida e eficiente de criar uma cópia para testes.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12952,10 +12952,10 @@
     "explanation": "S3 → SQS → Lambda é o padrão serverless ideal para processamento event-driven com demanda variável. DynamoDB é a melhor opção para armazenamento de dados JSON.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -12987,10 +12987,10 @@
     "explanation": "AWS Glue ETL é projetado para conversão de formatos de dados em escala. Lambda de 1 GB excederia limites de memória/tempo; Glue ETL é a solução de menor overhead.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13022,10 +13022,10 @@
     "explanation": "AWS Backup é o serviço gerenciado para backups centralizados com retenção de longo prazo (até 100 anos). DLM é para EBS volumes, não RDS.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13060,10 +13060,10 @@
     "explanation": "EventBridge agenda a execução diária, Lambda consulta a API e formata os dados, e SES envia os e-mails para múltiplos destinatários.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13095,10 +13095,10 @@
     "explanation": "A OAI (Origin Access Identity) é o mecanismo do CloudFront para restringir acesso ao S3 apenas via CloudFront, impedindo acesso direto pela URL do S3.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13130,10 +13130,10 @@
     "explanation": "RDS Custom for Oracle permite acesso ao SO subjacente enquanto mantém a gestão automatizada do RDS. Réplica de leitura cross-region fornece DR com menor overhead.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13165,10 +13165,10 @@
     "explanation": "AWS PrivateLink permite conectividade privada e unidirecional a um serviço específico. O provedor cria um VPC endpoint service, e o consumidor cria um interface endpoint.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13203,10 +13203,10 @@
     "explanation": "DMS requer um servidor de replicação e uma tarefa de replicação contínua (CDC) para manter os bancos sincronizados durante a migração online.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13238,10 +13238,10 @@
     "explanation": "Amazon MQ gerenciado para RabbitMQ com ativo/standby fornece HA. Auto Scaling Multi-AZ para compute e RDS Multi-AZ para banco de dados minimizam overhead operacional.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13273,10 +13273,10 @@
     "explanation": "S3 Replication automatiza a cópia entre buckets. EventBridge suporta múltiplos destinos (Lambda e SageMaker Pipelines) em uma única regra, o que notificações S3 nativas não suportam.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13308,10 +13308,10 @@
     "explanation": "Volume Gateway no modo stored volumes mantém todos os dados localmente para acesso de baixa latência e faz backup assíncrono na AWS como snapshots EBS. Cached volumes armazenam apenas dados frequentes localmente. File Gateway é para armazenamento de arquivos, não volumes de bloco.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13343,10 +13343,10 @@
     "explanation": "Manter o bucket privado com OAI garante que apenas o CloudFront pode servir o conteúdo. As atualizações via CLI usam credenciais IAM separadas, que não dependem da OAI.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13378,10 +13378,10 @@
     "explanation": "SQS atua como um buffer que absorve picos de escrita, e Lambda consome as mensagens em uma taxa controlada para evitar throttling do DynamoDB. Auto Scaling reage lentamente a picos. ElastiCache é para leituras, não escritas.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13413,10 +13413,10 @@
     "explanation": "Um gateway endpoint VPC para S3 mantém o tráfego dentro da rede AWS sem custos adicionais. A política IAM na role da instância controla as permissões de acesso ao bucket S3.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13448,10 +13448,10 @@
     "explanation": "Uma réplica de leitura cross-region do RDS é a solução mais simples para reduzir a latência de leitura em outra região. Aurora Global Database adiciona complexidade desnecessária para este caso. DMS não é necessário quando réplicas nativas estão disponíveis.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13483,10 +13483,10 @@
     "explanation": "Multivalue answer routing retorna múltiplos endereços IP saudáveis em cada resposta DNS e remove automaticamente instâncias que falham nos health checks. Simple routing não suporta health checks. Weighted routing retorna apenas um valor por consulta. Failover routing é para cenários ativo-passivo.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13518,10 +13518,10 @@
     "explanation": "Aurora com Multi-AZ fornece failover automático rápido (geralmente <30s). ALB distribui tráfego HTTP/HTTPS de forma inteligente. Auto Scaling Multi-AZ garante escalabilidade e resiliência para a camada de aplicação.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13553,10 +13553,10 @@
     "explanation": "ALB em sub-redes públicas aceita tráfego da internet e encaminha para as instâncias EC2 em sub-redes privadas, que não são diretamente acessíveis. Security groups restringem o tráfego das instâncias apenas ao ALB.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13588,10 +13588,10 @@
     "explanation": "SQS garante que nenhum trabalho é perdido, atuando como buffer durável. Auto Scaling baseado no tamanho da fila (ApproximateNumberOfMessagesVisible) ajusta a frota proporcionalmente ao backlog de trabalhos pendentes.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13623,10 +13623,10 @@
     "explanation": "Amazon FSx for Windows File Server é totalmente gerenciado e oferece suporte nativo ao protocolo SMB, Windows ACLs e integração direta com o Active Directory. EFS usa NFS, não SMB. Transfer Family com S3 não suporta ACLs nativos do Windows.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13658,10 +13658,10 @@
     "explanation": "S3 + CloudFront para conteúdo estático, API Gateway + Lambda para a API, e DynamoDB para banco de dados formam uma arquitetura totalmente serverless que escala automaticamente e elimina a gestão de servidores.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13693,10 +13693,10 @@
     "explanation": "O procedimento correto é: snapshot → copiar snapshot com criptografia KMS → restaurar nova instância a partir do snapshot criptografado. Não é possível habilitar criptografia em uma instância RDS existente diretamente nem criar réplica criptografada de uma instância não criptografada.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13728,10 +13728,10 @@
     "explanation": "AWS KMS é o serviço central para gerenciamento de chaves de criptografia na AWS. Suporta rotação automática, auditoria via CloudTrail e integração nativa com S3, EBS e RDS. CloudHSM é para requisitos de HSM dedicado. Secrets Manager é para segredos, não chaves de criptografia. ACM é para certificados SSL/TLS.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13763,10 +13763,10 @@
     "explanation": "ACM permite importar certificados SSL/TLS de terceiros e integrá-los diretamente ao ALB. Configurar um listener HTTPS no ALB com o certificado do ACM centraliza o gerenciamento e termina a SSL no balanceador de carga.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13798,10 +13798,10 @@
     "explanation": "Instâncias Spot oferecem até 90% de desconto em relação às instâncias On-Demand e são ideais para cargas de trabalho tolerantes a interrupções, como processamento em lote. Reserved Instances são para cargas contínuas. Dedicated Instances são mais caras e desnecessárias para este caso.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13836,10 +13836,10 @@
     "explanation": "Auto Scaling em sub-redes privadas + RDS Multi-AZ fornece HA e segurança para compute e banco de dados. VPC com sub-redes públicas/privadas, NAT gateways e ALB público completa a arquitetura segura com saída para internet.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13871,10 +13871,10 @@
     "explanation": "S3 Standard → Standard-IA (6 meses) → Glacier (2 anos) → Glacier Deep Archive (5 anos) otimiza custos em cada fase do ciclo de vida dos dados. Glacier Deep Archive é a classe mais barata para retenção de longo prazo.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13906,10 +13906,10 @@
     "explanation": "Instance store fornece o armazenamento temporário mais rápido e sem custo adicional (incluído no preço da instância). S3 é ideal para armazenamento durável de arquivos finais. S3 Glacier oferece o menor custo para arquivamento de acesso infrequente.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13941,10 +13941,10 @@
     "explanation": "Instâncias Spot no EKS oferecem até 90% de desconto. O Kubernetes redistribui automaticamente os pods quando um nó Spot é interrompido, tornando-o ideal para cargas tolerantes a interrupções. Fargate pode ser mais caro para cargas contínuas. Reserved Instances não oferecem o mesmo nível de desconto.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -13976,10 +13976,10 @@
     "explanation": "Um gateway endpoint VPC para DynamoDB é gratuito e mantém o tráfego dentro da rede AWS. Interface endpoints têm custo por hora e por GB. NAT gateways adicionam custos desnecessários e passam por IPs públicos. Direct Connect é desproporcionalmente caro para este caso.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -14011,10 +14011,10 @@
     "explanation": "Um NAT gateway por AZ garante que, se uma AZ falhar, as sub-redes privadas na outra AZ ainda tenham saída para a internet. Dois NAT gateways na mesma AZ não protegem contra falha de AZ. Internet gateways não servem sub-redes privadas diretamente.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -14046,10 +14046,10 @@
     "explanation": "Sub-redes em múltiplas AZs + Auto Scaling Multi-AZ garante que o aplicativo sobreviva à falha de uma AZ. RDS Multi-AZ fornece failover automático do banco de dados para a AZ standby. Esta é a arquitetura padrão de alta disponibilidade na AWS.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Simulado SAA-C03"
+      "createdBy": "A3 Cloud Academy"
     }
   },
   {
@@ -14081,10 +14081,10 @@
     "explanation": "O Amazon Data Firehose é um serviço serverless que escala automaticamente para ingerir fluxos contínuos de dados de sensores IoT e entregá-los diretamente no Amazon S3, onde ficam disponíveis para análise. A regra de S3 Lifecycle automatiza a transição para o S3 Glacier após 14 dias sem intervenção manual.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "AWS Skill Builder Trivia",
@@ -14120,10 +14120,10 @@
     "explanation": "O Amazon FSx for Lustre com armazenamento SSD oferece latência sub-milissegundo, taxa de transferência elevada para cargas Linux HPC e integração nativa bidirecional com o Amazon S3.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "AWS Skill Builder Trivia",
@@ -14159,10 +14159,10 @@
     "explanation": "No acesso cross-account, a IAM Role sempre deve ser criada na conta que detém os recursos a serem acessados (produção), com uma Trust Policy confiando na conta de origem (desenvolvimento) para que os usuários autorizados assumam a função via STS.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Simulado Comentado SAA-C03",
@@ -14198,10 +14198,10 @@
     "explanation": "O endpoint de leitura padrão do Aurora balanceia entre todas as réplicas do cluster. Criar um Custom Endpoint permite direcionar automaticamente o tráfego de leitura apenas para o subconjunto específico de réplicas selecionadas.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Simulado Comentado SAA-C03",
@@ -14241,10 +14241,10 @@
     "explanation": "O Amazon CloudFront é uma CDN que faz cache de conteúdo HTTP/HTTPS nas Edge Locations, enquanto o AWS Global Accelerator roteia tráfego TCP/UDP pela rede global da AWS usando dois endereços IP Anycast estáticos, sem fazer cache.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 12 - CloudFront e Global Accelerator",
@@ -14284,10 +14284,10 @@
     "explanation": "O AWS DataSync automatiza transferências de dados entre ambientes on-premises e serviços AWS (S3, EFS, FSx), preservando metadados e permissões de arquivos. Cache local e VTL pertencem ao AWS Storage Gateway.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 13 - Armazenamento Extra",
@@ -14326,10 +14326,10 @@
     "explanation": "A replicação do S3 exige versionamento habilitado na origem e no destino e uma IAM Role com permissões adequadas. Os buckets podem estar em contas diferentes e objetos pré-existentes requerem S3 Batch Replication.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 9 - Amazon S3 Fundamentos",
@@ -14369,10 +14369,10 @@
     "explanation": "O Amazon Polly converte texto em fala (Text-to-Speech) e o Amazon Transcribe converte fala/áudio em texto (Speech-to-Text).",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 20 - Machine Learning na AWS",
@@ -14412,10 +14412,10 @@
     "explanation": "Amazon RDS e Amazon Aurora são serviços de bancos de dados relacionais (SQL), enquanto DocumentDB, DynamoDB e Neptune são bancos NoSQL.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 18 - Bancos de Dados",
@@ -14454,10 +14454,10 @@
     "explanation": "AWS Glue e Amazon Athena são serviços totalmente serverless, escalando sob demanda sem gerenciamento de servidores ou clusters.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 19 - Dados e Analytics",
@@ -14494,10 +14494,10 @@
     "explanation": "A IAM Role fornece credenciais temporárias rotacionadas automaticamente pelo AWS STS via metadados da instância, evitando chaves de acesso fixas no código.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 1 - IAM",
@@ -14534,10 +14534,10 @@
     "explanation": "Na lógica de avaliação de políticas da AWS, qualquer negação explícita (Explicit Deny) em qualquer política aplicável (SCP, Resource Policy, Identity Policy, Permissions Boundary) sobrepõe qualquer permissão (Allow).",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 1 - IAM",
@@ -14574,10 +14574,10 @@
     "explanation": "O IAM Identity Center centraliza o Single Sign-On (SSO) e os Permission Sets em múltiplas contas do AWS Organizations, integrando-se ao Active Directory.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 1 - IAM",
@@ -14614,10 +14614,10 @@
     "explanation": "O usuário root possui privilégios irrestritos na conta e não deve ser utilizado para operações cotidianas nem ter chaves de acesso criadas.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 1 - IAM",
@@ -14654,10 +14654,10 @@
     "explanation": "Os quatro critérios principais para seleção de região AWS são: Conformidade/Governança de dados, Latência para os usuários, Disponibilidade de serviços e Preço.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 2 - Computação e Regiões",
@@ -14694,10 +14694,10 @@
     "explanation": "IPs públicos dinâmicos são liberados quando a instância entra no estado Stopped. Para manter um IP fixo entre paradas, deve-se associar um Elastic IP (ou colocar a instância atrás de um Load Balancer).",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 3 - EC2",
@@ -14734,10 +14734,10 @@
     "explanation": "O Cluster Placement Group posiciona as instâncias fisicamente próximas dentro de uma única Availability Zone, maximizando a largura de banda e minimizando a latência de rede.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 3 - EC2",
@@ -14774,10 +14774,10 @@
     "explanation": "Volumes EBS são vinculados a uma única AZ, mas snapshots do EBS são armazenados no S3 em nível regional e podem ser restaurados em qualquer AZ da mesma região.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 4 - Armazenamento de Instâncias",
@@ -14814,10 +14814,10 @@
     "explanation": "Não é possível criptografar diretamente um volume EBS existente; a conversão exige criar um snapshot, copiá-lo com criptografia KMS ativada e restaurar um novo volume.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 4 - Armazenamento de Instâncias",
@@ -14854,10 +14854,10 @@
     "explanation": "O Recycle Bin retém snapshots EBS e AMIs excluídos pelo período definido na regra de retenção, permitindo sua restauração antes da exclusão definitiva.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 4 - Armazenamento de Instâncias",
@@ -14894,10 +14894,10 @@
     "explanation": "O EBS Multi-Attach permite anexar um único volume Provisioned IOPS a até 16 instâncias Nitro na mesma AZ, exigindo um sistema de arquivos cluster-aware.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 4 - Armazenamento de Instâncias",
@@ -14934,10 +14934,10 @@
     "explanation": "Externalizar o estado de sessão para um armazenamento compartilhado em memória como o ElastiCache permite escalar e substituir instâncias EC2 sem perda de sessão.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 5 - Arquitetura Resiliente",
@@ -14974,10 +14974,10 @@
     "explanation": "O Amazon EFS é um sistema de arquivos NFS gerenciado, elástico e multi-AZ que pode ser montado simultaneamente por centenas ou milhares de instâncias EC2 Linux.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 5 - Arquitetura Resiliente",
@@ -15014,10 +15014,10 @@
     "explanation": "Pré-empacotar dependências e binários em uma AMI (Golden Image) reduz drasticamente o tempo de boot durante eventos de scale-out.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 5 - Arquitetura Resiliente",
@@ -15054,10 +15054,10 @@
     "explanation": "Tanto o cache em memória quanto as réplicas de leitura descarregam o tráfego de leitura do banco primário (enquanto Multi-AZ foca em alta disponibilidade e failover).",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 5 - Arquitetura Resiliente",
@@ -15094,10 +15094,10 @@
     "explanation": "Referenciar o Security Group da aplicação como origem permite que novas instâncias criadas pelo Auto Scaling sejam autorizadas automaticamente sem depender de IPs fixos.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 5 - Arquitetura Resiliente",
@@ -15134,10 +15134,10 @@
     "explanation": "O ALB opera na camada 7 (HTTP/HTTPS) e permite rotear tráfego com base em URL path, hostname, cabeçalhos e query strings.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 6 - Alta Disponibilidade e Escalabilidade",
@@ -15174,10 +15174,10 @@
     "explanation": "O NLB opera na camada 4 (TCP/UDP/TLS), oferece altíssima vazão com latência ultrabaixa e atribui um IP estático (ou Elastic IP) por Availability Zone.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 6 - Alta Disponibilidade e Escalabilidade",
@@ -15214,10 +15214,10 @@
     "explanation": "Um bucket S3 possui capacidade ilimitada, mas cada objeto individual pode ter no máximo 5 TB. Arquivos maiores que 5 GB exigem Multipart Upload.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 9 - Amazon S3 Fundamentos",
@@ -15254,10 +15254,10 @@
     "explanation": "A replicação padrão do S3 aplica-se apenas a novos objetos criados após a configuração da regra; objetos pré-existentes são sincronizados usando S3 Batch Replication.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 9 - Amazon S3 Fundamentos",
@@ -15294,10 +15294,10 @@
     "explanation": "O S3 Intelligent-Tiering monitora automaticamente os padrões de acesso e move os objetos entre camadas de acesso frequente e infrequente sem cobrança de taxa de recuperação.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 9 - Amazon S3 Fundamentos",
@@ -15334,10 +15334,10 @@
     "explanation": "O S3 Glacier Deep Archive é a classe de armazenamento mais barata da AWS, ideal para retenção de longo prazo (7–10+ anos) com tempo de recuperação padrão de 12 a 48 horas.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 9 - Amazon S3 Fundamentos",
@@ -15374,10 +15374,10 @@
     "explanation": "Como os dados são recriáveis e acessados com pouca frequência, o S3 One Zone-IA oferece custo ~20% menor que o Standard-IA ao armazenar em apenas uma Availability Zone.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 9 - Amazon S3 Fundamentos",
@@ -15414,10 +15414,10 @@
     "explanation": "As políticas de S3 Lifecycle automatizam ações de transição entre classes de armazenamento e ações de expiração (exclusão) com base na idade dos objetos.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 10 - Amazon S3 Avançado",
@@ -15454,10 +15454,10 @@
     "explanation": "Partes de uploads multipart não concluídos continuam consumindo e sendo cobradas no S3 até serem concluídas ou abortadas via S3 Lifecycle (AbortIncompleteMultipartUpload).",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 10 - Amazon S3 Avançado",
@@ -15494,10 +15494,10 @@
     "explanation": "Com o Requester Pays ativado, o proprietário do bucket paga apenas pelo armazenamento, enquanto o solicitante autenticado na AWS paga pelas requisições e transferência de dados.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 10 - Amazon S3 Avançado",
@@ -15534,10 +15534,10 @@
     "explanation": "O SSE-KMS registra cada chamada de criptografia e descriptografia no AWS CloudTrail e permite controle de acesso via Key Policies e IAM.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 11 - Segurança no Amazon S3",
@@ -15574,10 +15574,10 @@
     "explanation": "A regra CORS deve ser configurada no bucket que recebe a requisição cross-origin (bucket de destino), liberando a origem do site que faz o pedido.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 11 - Segurança no Amazon S3",
@@ -15614,10 +15614,10 @@
     "explanation": "A ativação ou desativação do MFA Delete em um bucket versionado só pode ser executada pelo proprietário da conta (usuário root).",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 11 - Segurança no Amazon S3",
@@ -15654,10 +15654,10 @@
     "explanation": "Buckets de destino para S3 Server Access Logging devem ser separados dos buckets monitorados para evitar loops recursivos de gravação.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 11 - Segurança no Amazon S3",
@@ -15694,10 +15694,10 @@
     "explanation": "A URL pré-assinada concede acesso temporário a um objeto privado herdando as permissões de quem a gerou até o tempo de expiração configurado.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 11 - Segurança no Amazon S3",
@@ -15734,10 +15734,10 @@
     "explanation": "No modo Compliance do S3 Object Lock (WORM), nenhum usuário (nem o root) pode excluir o objeto ou encurtar o período de retenção antes do prazo expirar.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 11 - Segurança no Amazon S3",
@@ -15774,10 +15774,10 @@
     "explanation": "S3 Access Points criam endpoints nomeados com políticas individuais vinculadas ao bucket, facilitando o gerenciamento de permissões em escala.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 11 - Segurança no Amazon S3",
@@ -15814,10 +15814,10 @@
     "explanation": "O OAC permite que o CloudFront autentique requisições ao bucket S3 privado enquanto o bloqueio de acesso público (Block Public Access) permanece ativo.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 12 - CloudFront e Global Accelerator",
@@ -15854,10 +15854,10 @@
     "explanation": "O Global Accelerator roteia pacotes TCP/UDP pelo backbone global da AWS a partir da Edge Location mais próxima do usuário e realiza failover de saúde em segundos.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 12 - CloudFront e Global Accelerator",
@@ -15894,10 +15894,10 @@
     "explanation": "A invalidação remove o objeto em cache das Edge Locations antes da expiração do TTL, forçando o CloudFront a buscar a nova versão na origem.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 12 - CloudFront e Global Accelerator",
@@ -15934,10 +15934,10 @@
     "explanation": "A Geo Restriction nativa do CloudFront bloqueia ou permite acesso com base no país detectado pelo endereço IP do espectador.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 12 - CloudFront e Global Accelerator",
@@ -15974,10 +15974,10 @@
     "explanation": "Enquanto Signed URLs dão acesso a um arquivo individual, Signed Cookies autorizam o acesso a múltiplos arquivos restritos sem alterar cada URL.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 12 - CloudFront e Global Accelerator",
@@ -16014,10 +16014,10 @@
     "explanation": "CloudFront Functions executam código JavaScript leve diretamente nas Edge Locations com execução sub-milissegundo e custo uma fração do Lambda@Edge.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 12 - CloudFront e Global Accelerator",
@@ -16054,10 +16054,10 @@
     "explanation": "Origin Groups fornecem failover automático de origem no CloudFront quando a origem primária retorna códigos de status de erro configurados.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 12 - CloudFront e Global Accelerator",
@@ -16094,10 +16094,10 @@
     "explanation": "Quanto menos variações desnecessárias compõem a Cache Key, maior a probabilidade de requisições diferentes reaproveitarem o mesmo objeto em cache.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 12 - CloudFront e Global Accelerator",
@@ -16134,10 +16134,10 @@
     "explanation": "Transferir 400 TB por um link de 100 Mbps levaria mais de um ano; dispositivos Snowball Edge permitem transferência física rápida e segura.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 13 - Armazenamento Extra",
@@ -16174,10 +16174,10 @@
     "explanation": "O AWS Snowball importa os dados diretamente para o S3 Standard; a transição para classes Glacier é feita por meio de políticas de ciclo de vida do S3.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 13 - Armazenamento Extra",
@@ -16214,10 +16214,10 @@
     "explanation": "O FSx for Windows File Server é construído sobre Windows Server, oferecendo suporte nativo a SMB, NTFS, DFS e integração ao Active Directory.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 13 - Armazenamento Extra",
@@ -16254,10 +16254,10 @@
     "explanation": "A implantação Scratch não replica dados internamente e possui custo menor, sendo ideal para processamento temporário de curto prazo.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 13 - Armazenamento Extra",
@@ -16294,10 +16294,10 @@
     "explanation": "O FSx for NetApp ONTAP oferece armazenamento multiprotocolo (NFS, SMB e iSCSI) com recursos corporativos como SnapMirror e deduplicação.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 13 - Armazenamento Extra",
@@ -16334,10 +16334,10 @@
     "explanation": "O Tape Gateway emula uma biblioteca de fitas virtuais compatível com os principais softwares de backup e armazena as fitas virtuais no S3 e Glacier.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 13 - Armazenamento Extra",
@@ -16374,10 +16374,10 @@
     "explanation": "O AWS Transfer Family oferece endpoints gerenciados para SFTP, FTPS, FTP e AS2 integrados diretamente ao Amazon S3 e ao Amazon EFS.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 13 - Armazenamento Extra",
@@ -16414,10 +16414,10 @@
     "explanation": "O Amazon SQS atua como buffer durável e escalável, absorvendo picos de mensagens para que os workers processem no seu próprio ritmo.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 14 - Integração e Mensageria",
@@ -16454,10 +16454,10 @@
     "explanation": "O Visibility Timeout padrão é de 30 segundos; se o worker demorar mais que esse tempo antes de excluir a mensagem, ela volta a ficar visível na fila.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 14 - Integração e Mensageria",
@@ -16494,10 +16494,10 @@
     "explanation": "O AWS Fargate é um mecanismo de computação serverless para contêineres que elimina a gestão de servidores EC2.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 15 - Contêineres",
@@ -16534,10 +16534,10 @@
     "explanation": "As ECS Task Roles permitem conceder permissões IAM granulares no nível de cada tarefa/serviço, em vez de compartilhar uma única role ampla na instância.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 15 - Contêineres",
@@ -16574,10 +16574,10 @@
     "explanation": "O Amazon EKS executa o control plane gerenciado do Kubernetes upstream certificado, garantindo portabilidade para cargas Kubernetes existentes.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 15 - Contêineres",
@@ -16614,10 +16614,10 @@
     "explanation": "Para tarefas contínuas acima de 15 minutos, recomenda-se AWS Fargate, AWS Batch ou orquestração em etapas com AWS Step Functions.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 16 - Serverless",
@@ -16654,10 +16654,10 @@
     "explanation": "O AWS Step Functions orquestra fluxos de trabalho distribuídos como máquinas de estado com tratamento de erros, retries e padrões de callback/aprovação humana.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 16 - Serverless",
@@ -16694,10 +16694,10 @@
     "explanation": "O Cognito Identity Pools troca tokens de autenticação por credenciais temporárias da AWS, e a variável de política restringe o prefixo S3 ao ID único de cada usuário.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 16 - Serverless",
@@ -16734,10 +16734,10 @@
     "explanation": "Essa é a pilha de referência 100% serverless da AWS para backends web e mobile altamente escaláveis sem gerenciamento de servidores.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 17 - Arquitetura Serverless",
@@ -16774,10 +16774,10 @@
     "explanation": "O Amazon Neptune é um banco de dados de grafos totalmente gerenciado otimizado para armazenar e navegar rapidamente por bilhões de relacionamentos.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 18 - Bancos de Dados",
@@ -16814,10 +16814,10 @@
     "explanation": "O Amazon DocumentDB é um banco de dados de documentos gerenciado compatível com APIs e drivers do MongoDB.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 18 - Bancos de Dados",
@@ -16854,10 +16854,10 @@
     "explanation": "O Amazon Timestream é um banco de dados serverless de séries temporais com armazenamento em camadas automático (memória para dados recentes e magnético para dados históricos).",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 18 - Bancos de Dados",
@@ -16894,10 +16894,10 @@
     "explanation": "Diferente do ElastiCache (que atua como cache volátil), o Amazon MemoryDB utiliza um log transacional distribuído multi-AZ para oferecer durabilidade como banco de dados primário.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 18 - Bancos de Dados",
@@ -16934,10 +16934,10 @@
     "explanation": "O Amazon Keyspaces é um banco de dados de colunas largas gerenciado, serverless e compatível com Apache Cassandra.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 18 - Bancos de Dados",
@@ -16974,10 +16974,10 @@
     "explanation": "O Amazon Aurora oferece desempenho superior ao MySQL/PostgreSQL padrão com armazenamento distribuído em 6 cópias através de 3 AZs e failover rápido.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 18 - Bancos de Dados",
@@ -17014,10 +17014,10 @@
     "explanation": "O S3 armazena objetos binários grandes de forma econômica e escalável, enquanto o DynamoDB indexa os metadados e ponteiros com latência previsível de milissegundos.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 18 - Bancos de Dados",
@@ -17054,10 +17054,10 @@
     "explanation": "O Amazon Athena executa consultas SQL interativas diretamente sobre arquivos no Amazon S3 de forma serverless.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 19 - Dados e Analytics",
@@ -17094,10 +17094,10 @@
     "explanation": "Como o Athena cobra pela quantidade de dados lidos no S3, o formato colunar Parquet comprimido e particionado reduz drasticamente o volume escaneado.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 19 - Dados e Analytics",
@@ -17134,10 +17134,10 @@
     "explanation": "O Amazon Redshift é o data warehouse OLAP da AWS e suporta replicação automática de snapshots para uma região secundária de DR.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 19 - Dados e Analytics",
@@ -17174,10 +17174,10 @@
     "explanation": "O DynamoDB não é otimizado para buscas textuais parciais; replicar alterações via Streams para o OpenSearch resolve pesquisas complexas de texto.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 19 - Dados e Analytics",
@@ -17214,10 +17214,10 @@
     "explanation": "Os Job Bookmarks rastreiam o estado dos dados já processados em execuções anteriores para que o job processe apenas novos arquivos incrementais.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 19 - Dados e Analytics",
@@ -17254,10 +17254,10 @@
     "explanation": "O AWS Lake Formation centraliza a governança do Data Lake e aplica controle de acesso granular por banco, tabela, coluna e linha.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 19 - Dados e Analytics",
@@ -17294,10 +17294,10 @@
     "explanation": "O Amazon MSK gerencia o provisionamento, manutenção e alta disponibilidade de clusters Apache Kafka nativos na AWS.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 19 - Dados e Analytics",
@@ -17334,10 +17334,10 @@
     "explanation": "No Amazon EMR, os Task Nodes executam apenas processamento (sem armazenar dados no HDFS), podendo ser interrompidos com segurança usando Spot Instances.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 19 - Dados e Analytics",
@@ -17374,10 +17374,10 @@
     "explanation": "O Amazon Textract vai além do OCR simples, identificando estruturalmente formulários, campos e tabelas em documentos escaneados e PDFs.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 20 - Machine Learning na AWS",
@@ -17414,10 +17414,10 @@
     "explanation": "O Rekognition detecta conteúdo impróprio em imagens/vídeos e o Amazon A2I cria fluxos de revisão humana para previsões abaixo do limiar de confiança.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 20 - Machine Learning na AWS",
@@ -17454,10 +17454,10 @@
     "explanation": "O Amazon Comprehend é um serviço gerenciado de Processamento de Linguagem Natural (NLP) para análise de sentimentos, entidades, idiomas e tópicos.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 20 - Machine Learning na AWS",
@@ -17494,10 +17494,10 @@
     "explanation": "O Amazon Connect é o contact center em nuvem da AWS e o Amazon Lex fornece a interface conversacional por voz e texto (mesma engine da Alexa).",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 20 - Machine Learning na AWS",
@@ -17534,10 +17534,10 @@
     "explanation": "O Amazon Kendra é um serviço de busca corporativa inteligente baseado em machine learning que indexa repositórios de documentos e responde a consultas em linguagem natural.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 20 - Machine Learning na AWS",
@@ -17574,10 +17574,10 @@
     "explanation": "O Amazon Personalize utiliza a mesma tecnologia de recomendação da Amazon.com como serviço totalmente gerenciado via API.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 20 - Machine Learning na AWS",
@@ -17614,10 +17614,10 @@
     "explanation": "O Amazon Comprehend Medical é um serviço NLP especializado em extrair entidades médicas e informações clínicas de textos não estruturados com conformidade HIPAA.",
     "reference_url": "",
     "validation": {
-      "status": "pending",
-      "validatedAt": null,
+      "status": "validated",
+      "validatedAt": "2026-12-15T22:48:27.747Z",
       "validatorVersion": "1.0",
-      "createdBy": "A3 Cloud Academy - Cloudy Academy Import"
+      "createdBy": "A3 Cloud Academy"
     },
     "source": {
       "origin": "Módulo 20 - Machine Learning na AWS",
