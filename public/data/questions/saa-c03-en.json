@@ -16186,5 +16186,2312 @@
       "origin": "Módulo 20 - Machine Learning na AWS",
       "originalId": "saa-c03-097"
     }
+  },
+  {
+    "questionId": "saa-c03-880670dc",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma instituição financeira possui uma conexão AWS Direct Connect entre seu data center on-premises e uma Amazon VPC. Aplicações legadas executadas no data center on-premises precisam ler e gravar arquivos confidenciais em um bucket do Amazon S3 na mesma Região da VPC, sem que nenhum tráfego passe pela internet pública. Qual solução atende a esse requisito?",
+    "options": [
+      "Criar um VPC Gateway Endpoint para o Amazon S3 na VPC e anunciar o prefixo do S3 via BGP pelo Direct Connect.",
+      "Criar um VPC Interface Endpoint (AWS PrivateLink) para o Amazon S3 na VPC e rotear o tráfego on-premises pelo Direct Connect para os endereços IP privados do endpoint.",
+      "Configurar um NAT Gateway na VPC com um Elastic IP dedicado e liberar esse IP na política do bucket do Amazon S3.",
+      "Ativar o S3 Transfer Acceleration no bucket e configurar uma rota estática no Virtual Private Gateway apontando para o endpoint acelerado."
+    ],
+    "correct": 1,
+    "explanation": "Gateway Endpoint do S3 não é acessível de fora da VPC; exige VPC Interface Endpoint (PrivateLink) para acesso on-premises via Direct Connect.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-145c6d2e",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Um arquiteto criou uma sub-rede pública com uma instância EC2 que hospeda um servidor web HTTPS (porta 443). O Security Group permite entrada na porta 443 de 0.0.0.0/0 e todo tráfego de saída. A Network ACL (NACL) personalizada da sub-rede tem apenas duas regras: entrada permitindo TCP 443 de 0.0.0.0/0 e saída permitindo TCP 443 para 0.0.0.0/0. Os clientes na internet recebem erro de timeout ao tentar acessar o site. Qual ajuste corrige o problema seguindo o menor privilégio?",
+    "options": [
+      "Adicionar uma regra de entrada no Security Group permitindo portas efêmeras TCP 1024-65535 de 0.0.0.0/0.",
+      "Adicionar uma regra de saída na NACL permitindo tráfego TCP nas portas efêmeras 1024-65535 para 0.0.0.0/0.",
+      "Adicionar uma regra de entrada na NACL permitindo tráfego TCP nas portas efêmeras 1024-65535 de 0.0.0.0/0.",
+      "Alterar o Security Group de stateless para stateful para permitir o retorno automático das conexões HTTPS."
+    ],
+    "correct": 1,
+    "explanation": "NACL é stateless: além da entrada 443, exige regra explícita de saída nas portas efêmeras (1024-65535) para o pacote de retorno.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-209dbe55",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "A Conta A armazena arquivos sigilosos em um bucket do Amazon S3 criptografado com uma chave gerenciada pelo cliente (CMK) no AWS KMS. Uma função AWS Lambda executada na Conta B precisa baixar e descriptografar esses objetos. A política do bucket S3 já concede s3:GetObject para a função de execução do Lambda na Conta B, mas a chamada falha com AccessDenied. O que é necessário configurar para liberar o acesso?",
+    "options": [
+      "Adicionar apenas a permissão kms:Decrypt na política IAM da função de execução do Lambda na Conta B.",
+      "Atualizar a Key Policy da chave KMS na Conta A para permitir acesso à Conta B e garantir que a política IAM da role na Conta B permita kms:Decrypt.",
+      "Ativar a replicação entre contas da chave KMS para que a Conta B receba uma cópia sincronizada da CMK.",
+      "Alterar a criptografia padrão do bucket para SSE-S3, pois chaves KMS gerenciadas pelo cliente não suportam descriptografia entre contas."
+    ],
+    "correct": 1,
+    "explanation": "KMS Cross-Account exige os dois lados: Key Policy na conta dona da chave (Conta A) + IAM Policy (kms:Decrypt) na conta cliente (Conta B).",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-f2cd99b5",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma auditoria identificou que uma instância de produção do Amazon RDS para PostgreSQL não foi criada com criptografia em repouso ativada. A conformidade exige que todos os dados e backups futuros estejam criptografados com uma chave KMS gerenciada pelo cliente. Qual procedimento atende ao requisito?",
+    "options": [
+      "Modificar a instância do Amazon RDS em execução no console, ativar a criptografia KMS e aplicar a mudança imediatamente.",
+      "Criar um snapshot do banco RDS, copiar esse snapshot habilitando a criptografia com a chave KMS e restaurar uma nova instância do RDS a partir do snapshot criptografado.",
+      "Criar uma réplica de leitura criptografada diretamente a partir da instância não criptografada e promovê-la para instância primária.",
+      "Ativar a criptografia transparente no grupo de parâmetros do RDS e reinicializar a instância primária."
+    ],
+    "correct": 1,
+    "explanation": "Não é possível criptografar RDS existente no lugar; o fluxo é snapshot → cópia criptografada → restaurar nova instância.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-6a4ef997",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Um portal estático hospedado no bucket S3 'site-empresa' executa scripts JavaScript que buscam fontes e arquivos JSON hospedados em outro bucket S3 'ativos-empresa'. Os usuários relatam que o navegador bloqueia o carregamento com erro de CORS. Onde e o que deve ser configurado?",
+    "options": [
+      "Configurar uma regra de CORS no bucket site-empresa autorizando o domínio de ativos-empresa.",
+      "Configurar uma regra de CORS no bucket ativos-empresa autorizando a origem do domínio de site-empresa e o método HTTP GET.",
+      "Ativar o recurso S3 Transfer Acceleration em ambos os buckets e adicionar o cabeçalho Access-Control-Allow-Origin na política de bucket.",
+      "Criar uma IAM Role compartilhada entre os dois buckets permitindo s3:GetBucketCors para usuários anônimos."
+    ],
+    "correct": 1,
+    "explanation": "CORS é configurado no bucket de destino que serve os recursos (ativos-empresa), autorizando a origem do site chamador.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-b6f654e2",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma equipe de desenvolvedores precisa de permissão para criar e gerenciar suas próprias IAM Roles para novas funções Lambda, mas a equipe de segurança precisa impedir que qualquer desenvolvedor crie uma Role com privilégios de administrador. Qual mecanismo do IAM resolve isso?",
+    "options": [
+      "Anexar uma Service Control Policy (SCP) diretamente aos usuários IAM dos desenvolvedores.",
+      "Criar uma IAM Permissions Boundary definindo o teto máximo de permissões e exigir que toda nova Role criada tenha essa Permissions Boundary anexada.",
+      "Configurar uma política baseada em recurso no AWS Lambda negando iam:CreateRole para todos os serviços fora da VPC.",
+      "Usar o AWS Config com uma regra periódica que exclui Roles administrativas a cada 12 horas."
+    ],
+    "correct": 1,
+    "explanation": "IAM Permissions Boundary define o teto máximo para Roles criadas por terceiros, evitando escalação de privilégios.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-25c337df",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma fintech hospeda uma aplicação web em instâncias EC2 atrás de um ALB voltado para a internet. Todos os dados em trânsito devem ser criptografados de ponta a ponta e a renovação dos certificados SSL/TLS precisa ocorrer automaticamente. Qual solução atende?",
+    "options": [
+      "Provisionar um certificado SSL/TLS privado no ACM e associá-lo ao listener HTTPS do ALB.",
+      "Comprar um certificado de uma autoridade certificadora externa, importá-lo no AWS IAM e associá-lo ao ALB.",
+      "Provisionar um certificado SSL/TLS público no ACM, associá-lo ao listener HTTPS do ALB e manter a comunicação HTTPS entre o ALB e os alvos EC2.",
+      "Colocar o Amazon CloudFront com certificado padrão na frente do ALB e configurar CloudFront para encaminhar ao ALB por HTTP."
+    ],
+    "correct": 2,
+    "explanation": "ALB voltado para a internet exige certificado público no ACM; CloudFront→ALB em HTTP quebra criptografia ponta a ponta.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-11ca634f",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "A equipe de operações percebeu um pico suspeito de tráfego de rede saindo de uma instância EC2 e precisa descobrir quais endereços IP externos e portas de destino estão sendo contatados. Qual serviço deve ser utilizado?",
+    "options": [
+      "AWS CloudTrail filtrado por eventos de rede da instância EC2.",
+      "VPC Flow Logs ativados na VPC, sub-rede ou interface de rede (ENI) da instância.",
+      "AWS Health Dashboard com filtro de anomalias de conectividade da conta.",
+      "Amazon CloudWatch Logs padrão da instância sem configuração adicional de rede."
+    ],
+    "correct": 1,
+    "explanation": "VPC Flow Logs registram IPs e portas de origem/destino do tráfego de rede; CloudTrail registra chamadas de API.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-bbb576ca",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma empresa usa AWS Organizations com contas de gerenciamento, produção e três contas de não produção na OU raiz. O time de segurança criou uma SCP para restringir o uso de instâncias GPU caras apenas nas três contas de não produção, sem impactar a conta de produção. Quais duas ações atendem? (Selecione DUAS.)",
+    "options": [
+      "Anexar a SCP à Root OU da organização.",
+      "Anexar a SCP diretamente a cada uma das três contas-membro de não produção.",
+      "Anexar a SCP à conta de gerenciamento do AWS Organizations.",
+      "Criar uma OU para a conta de produção e mover a conta de produção para ela e anexar a SCP à Root OU sem exceções.",
+      "Criar uma nova OU para não produção, mover as três contas-membro para essa OU e anexar a SCP à nova OU."
+    ],
+    "correct": [
+      1,
+      4
+    ],
+    "explanation": "SCP na Root OU afetaria Produção; aplica-se diretamente às 3 contas ou a uma nova OU com elas.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-5fac8570",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "O CISO exige uma garantia preventiva de que nenhum objeto S3 na conta jamais possa ser exposto publicamente, nem mesmo se um administrador tentar alterar a configuração. Qual solução atende?",
+    "options": [
+      "Ativar o Amazon GuardDuty para detectar políticas de bucket públicas e acionar uma função Lambda de remediação.",
+      "Ativar o S3 Block Public Access no nível da conta e aplicar uma SCP no AWS Organizations impedindo que identidades IAM alterem essa configuração.",
+      "Configurar o AWS Trusted Advisor para enviar alertas por e-mail sempre que um bucket público for criado.",
+      "Usar o AWS Resource Access Manager (RAM) para auditar ACLs públicas e reverter permissões via SNS + Lambda."
+    ],
+    "correct": 1,
+    "explanation": "S3 Block Public Access (nível da conta) + SCP é controle preventivo; GuardDuty/Trusted Advisor são detectivos.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-34fef0f8",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Um banco precisa arquivar contratos financeiros em S3 por 7 anos. Nenhum arquivo pode ser excluído ou sobrescrito, e o período de retenção não pode ser reduzido nem mesmo pelo usuário-raiz da conta AWS. Qual configuração atende?",
+    "options": [
+      "Ativar o versionamento do S3 e habilitar o recurso MFA Delete no bucket.",
+      "Ativar o versionamento do S3 e configurar o S3 Object Lock no modo Governance com retenção de 7 anos.",
+      "Ativar o versionamento do S3 e configurar o S3 Object Lock no modo Compliance com retenção de 7 anos.",
+      "Configurar uma política de bucket negando s3:DeleteObject para o princípio * (todos os usuários)."
+    ],
+    "correct": 2,
+    "explanation": "S3 Object Lock (Compliance Mode) + Versioning impede exclusão ou redução de retenção até mesmo pelo root.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-060108d6",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação crítica em ECS precisa se conectar a um banco Amazon RDS. A política interna exige que as credenciais sejam criptografadas e rotacionadas automaticamente a cada 30 dias sem código personalizado. Qual serviço escolher?",
+    "options": [
+      "AWS Systems Manager Parameter Store (SecureString) com chave KMS.",
+      "AWS KMS armazenando diretamente usuário e senha nos metadados da CMK.",
+      "AWS Secrets Manager configurado com rotação automática integrada para o Amazon RDS.",
+      "Variáveis de ambiente criptografadas na definição de tarefa do Amazon ECS atualizadas por um job cron."
+    ],
+    "correct": 2,
+    "explanation": "Secrets Manager oferece rotação automática nativa integrada ao RDS; Parameter Store exige código Lambda manual.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-7d3bd1a4",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma corporação gerencia 18 VPCs e precisa de roteamento segmentado e inspeção profunda de pacotes (DPI) com IDS/IPS tanto entre VPCs quanto para internet, sem gerenciar appliances virtuais de terceiros. Qual arquitetura atende?",
+    "options": [
+      "Conectar todas as VPCs em malha completa de VPC Peering e aplicar AWS WAF em cada VPC.",
+      "Conectar as VPCs a um AWS Transit Gateway com tabelas de rotas segmentadas e rotear o tráfego por uma VPC de inspeção com AWS Network Firewall.",
+      "Implantar um Gateway Load Balancer em cada uma das 18 VPCs com grupos de segurança rigorosos.",
+      "Usar AWS Shield Advanced associado a um VPC Peering centralizado para bloquear tráfego malicioso L3-L7."
+    ],
+    "correct": 1,
+    "explanation": "Transit Gateway + AWS Network Firewall entregam segmentação multi-VPC + DPI/IDS/IPS gerenciados.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-75a96eb8",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma plataforma de cursos armazena dezenas de vídeos HLS e PDFs por módulo em S3 privado distribuídos pelo CloudFront. Apenas alunos autenticados podem acessar, sem reescrever URL de cada arquivo. Qual solução atende?",
+    "options": [
+      "Configurar CloudFront com Origin Access Control (OAC) e autenticar usando CloudFront Signed Cookies.",
+      "Configurar CloudFront com OAC e gerar S3 Pre-signed URLs individuais para cada segmento de vídeo e PDF.",
+      "Tornar o bucket S3 público somente para leitura e restringir o acesso usando cabeçalho Referer no AWS WAF.",
+      "Configurar CloudFront Signed URLs para o arquivo index.html e deixar os demais arquivos do módulo em cache público."
+    ],
+    "correct": 0,
+    "explanation": "OAC bloqueia acesso direto ao S3; Signed Cookies liberam múltiplos arquivos sem reescrever URLs individuais.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-b4b719b6",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma empresa precisa cancelar automaticamente qualquer tentativa de agendar a exclusão de uma chave KMS e enviar um alerta por e-mail via SNS, com a menor sobrecarga operacional. Qual abordagem escolher?",
+    "options": [
+      "CloudTrail para CloudWatch Logs, filtro de métrica e alarme que publica no SNS, cancelando manualmente.",
+      "Regra do Amazon EventBridge que detecta ScheduleKeyDeletion e aciona um runbook do AWS Systems Manager Automation para cancelar a exclusão, publicando no SNS.",
+      "Função Lambda personalizada acionada por CloudWatch e regra do AWS Config para impedir a chamada.",
+      "Ativar o AWS Shield Standard na conta e configurar uma política de bucket S3 bloqueando operações do KMS."
+    ],
+    "correct": 1,
+    "explanation": "EventBridge → SSM Automation Runbook + SNS cancela ScheduleKeyDeletion e alerta com menor overhead.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-5b8e3651",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma consultoria externa de segurança (com sua própria conta AWS) precisa de acesso somente leitura na conta de Produção com credenciais temporárias e proteção contra confused deputy. Como configurar?",
+    "options": [
+      "Criar um usuário IAM na conta de Produção e gerar chaves de acesso estáticas.",
+      "Criar uma IAM Role na conta da consultoria com política de confiança apontando para Produção.",
+      "Criar uma IAM Role na conta de Produção com permissões somente leitura, cuja política de confiança autoriza a conta da consultoria e exige condição sts:ExternalId.",
+      "Criar um IAM Group na conta de Produção e adicionar o ARN do usuário-raiz da consultoria."
+    ],
+    "correct": 2,
+    "explanation": "IAM Role fica na conta dona dos recursos, confiando na conta terceira e exigindo sts:ExternalId contra confused deputy.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-02db3486",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma empresa de saúde armazena milhões de documentos em S3 e precisa identificar continuamente se existem PII como CPF e números de cartão. Qual serviço usar?",
+    "options": [
+      "Amazon Inspector.",
+      "Amazon GuardDuty.",
+      "Amazon Macie.",
+      "AWS Artifact."
+    ],
+    "correct": 2,
+    "explanation": "Amazon Macie descobre e alerta PII/dados sensíveis no S3.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-db970fe0",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Um e-commerce sofre ataques DDoS volumétricos na camada de rede/transporte direcionados a CloudFront e ALBs. A diretoria exige suporte 24/7 do SRT e proteção financeira contra picos de cobrança. Qual serviço atende?",
+    "options": [
+      "AWS Shield Standard com regras baseadas em taxa no AWS WAF.",
+      "AWS Shield Advanced.",
+      "Amazon Route 53 Resolver DNS Firewall.",
+      "AWS Network Firewall com regras gerenciadas."
+    ],
+    "correct": 1,
+    "explanation": "AWS Shield Advanced cobre DDoS volumétrico L3/L4 + equipe SRT 24/7 + proteção contra custos de escala.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-61c1fa56",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Um arquiteto precisa configurar uma Bucket Policy para que apenas contas da organização acessem o bucket e requisições sem TLS sejam bloqueadas. Qual combinação de condições atende?",
+    "options": [
+      "Allow usando aws:SourceIp e Allow exigindo aws:SecureTransport = true.",
+      "Allow com aws:PrincipalOrgID igual ao ID da organização e Deny com aws:SecureTransport = false.",
+      "Deny usando aws:SourceVpc e ativar SSE-KMS padrão no bucket para forçar HTTPS.",
+      "Anexar um Security Group ao bucket S3 liberando apenas a porta 443."
+    ],
+    "correct": 1,
+    "explanation": "aws:PrincipalOrgID restringe às contas da organização + Deny com aws:SecureTransport = false bloqueia HTTP.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-c4cecb99",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Secure Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma empresa está migrando uma aplicação web de três camadas para uma VPC e precisa garantir isolamento de camadas e acesso administrativo seguro com menor custo e menor superfície de ataque. Quais duas ações? (Selecione DUAS.)",
+    "options": [
+      "Colocar a camada Web em sub-redes públicas e as camadas de Aplicação e Banco em sub-redes privadas, encadeando Security Groups.",
+      "Implantar dois Bastion Hosts em sub-redes públicas com porta TCP 22 aberta para 0.0.0.0/0.",
+      "Configurar o AWS Systems Manager Session Manager para permitir sessões administrativas sem abrir porta 22.",
+      "Usar o NAT Gateway existente como proxy SSH de entrada para as instâncias privadas.",
+      "Colocar todas as três camadas em sub-redes públicas e usar apenas NACLs para separar o tráfego."
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Encadeamento de Security Groups em sub-redes privadas + SSM Session Manager eliminam bastion host e porta 22.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-6fbc7952",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Resilient Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação de comércio eletrônico utiliza um Amazon RDS para MySQL Single-AZ em produção. A equipe precisa minimizar o tempo de inatividade em caso de falha da instância de banco de dados, mantendo o mesmo endpoint de conexão. Qual solução atende?",
+    "options": [
+      "Criar uma réplica de leitura na mesma AZ e promovê-la manualmente quando ocorrer uma falha.",
+      "Converter a instância para implantação Multi-AZ, permitindo failover automático para a instância standby com o mesmo endpoint DNS.",
+      "Configurar backups automatizados a cada 5 minutos e restaurar a partir do último snapshot disponível.",
+      "Implantar uma segunda instância RDS em outra AZ e usar o Route 53 com health checks para alternar entre elas."
+    ],
+    "correct": 1,
+    "explanation": "RDS Multi-AZ mantém uma réplica síncrona em outra AZ com failover automático transparente pelo mesmo endpoint DNS.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-f93abc93",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Resilient Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma empresa precisa replicar objetos de um bucket S3 na região us-east-1 para um bucket em eu-west-1 para fins de conformidade e recuperação de desastres. Os objetos devem ser criptografados em ambos os destinos com chaves KMS diferentes. Qual recurso do S3 atende?",
+    "options": [
+      "Configurar uma regra de ciclo de vida do S3 para mover objetos para a região eu-west-1 após 1 dia.",
+      "Usar AWS DataSync com agendamento para copiar novos objetos entre regiões a cada hora.",
+      "Configurar S3 Cross-Region Replication (CRR) com versionamento habilitado em ambos os buckets e especificar a chave KMS do destino na regra de replicação.",
+      "Habilitar S3 Transfer Acceleration e criar uma função Lambda para copiar objetos quando o evento s3:ObjectCreated for disparado."
+    ],
+    "correct": 2,
+    "explanation": "S3 CRR replica objetos automaticamente entre regiões; requer versionamento e permite especificar chave KMS distinta no destino.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-213479b0",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Resilient Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação web possui picos de tráfego imprevisíveis. As instâncias EC2 do grupo de Auto Scaling levam 4 minutos para concluir a inicialização e registrar-se no ALB. Durante picos repentinos os usuários experimentam latência alta. Qual ação reduz esse impacto?",
+    "options": [
+      "Configurar uma política de escalabilidade baseada em target tracking com warm pool habilitado para manter instâncias pré-inicializadas em estado Stopped.",
+      "Aumentar o período de cooldown do Auto Scaling para 10 minutos e usar instâncias maiores.",
+      "Substituir o ALB por um NLB para diminuir o tempo de registro dos alvos.",
+      "Definir a capacidade mínima do grupo igual à capacidade máxima para evitar escalabilidade."
+    ],
+    "correct": 0,
+    "explanation": "Warm Pool mantém instâncias pré-inicializadas em Stopped; ao escalar, elas iniciam muito mais rápido que lançar instâncias do zero.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-54ce89ed",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Resilient Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma empresa global opera uma aplicação ativa-passiva com stack primária em us-east-1 e stack de DR em eu-west-1. Quando us-east-1 fica indisponível, o tráfego deve ser direcionado automaticamente para eu-west-1. Qual configuração do Amazon Route 53 implementa isso?",
+    "options": [
+      "Criar registros de roteamento ponderado com peso 100 para us-east-1 e peso 0 para eu-west-1.",
+      "Criar registros de roteamento de failover com health checks, definindo us-east-1 como primário e eu-west-1 como secundário.",
+      "Criar registros de roteamento de latência e confiar na maior latência de uma região indisponível para redirecionar.",
+      "Configurar registros de roteamento simples com dois valores e deixar o DNS resolver escolher aleatoriamente."
+    ],
+    "correct": 1,
+    "explanation": "Route 53 Failover Routing com health checks redireciona automaticamente do primário para o secundário quando o health check falha.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-458f55c7",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Resilient Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação SaaS multi-tenant precisa de uma tabela NoSQL com latência de milissegundos em qualquer região onde opera. Os tenants podem escrever em qualquer região e os dados devem convergir globalmente. Qual serviço e recurso atendem?",
+    "options": [
+      "Amazon ElastiCache Global Datastore com replicação entre regiões.",
+      "Amazon RDS para PostgreSQL com réplicas de leitura entre regiões e promoção manual.",
+      "Amazon DynamoDB Global Tables, que replica automaticamente os itens entre regiões com resolução de conflitos last-writer-wins.",
+      "Amazon Aurora Global Database com endpoint de escrita único e réplicas de leitura em outras regiões."
+    ],
+    "correct": 2,
+    "explanation": "DynamoDB Global Tables oferece replicação ativa-ativa multi-região com escrita em qualquer região e resolução de conflitos automática.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-3f15a73e",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Resilient Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação de microserviços em instâncias EC2 atrás de um ALB está apresentando falhas intermitentes em 2 das 6 instâncias. Os clientes estão recebendo erros 502. Quais duas ações melhoram a resiliência imediata? (Selecione DUAS.)",
+    "options": [
+      "Configurar health checks do ALB com caminho HTTP que valide a saúde real da aplicação e habilitar o deregistro lento (deregistration delay).",
+      "Converter o ALB para um Classic Load Balancer para melhorar a detecção de falhas.",
+      "Configurar o Auto Scaling Group para substituir automaticamente instâncias que falhem nos health checks do ELB.",
+      "Desabilitar o cross-zone load balancing para isolar as instâncias com falha.",
+      "Mover todas as instâncias para uma única AZ para reduzir a latência de rede entre elas."
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Health checks HTTP do ALB detectam instâncias doentes; Auto Scaling com health check ELB substitui automaticamente instâncias que falham.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-d2d0a94f",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Resilient Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação de processamento de pedidos recebe picos de 10x o volume normal durante promoções. O backend não consegue processar todos os pedidos em tempo real, causando perda de mensagens. Qual padrão arquitetural resolve o problema?",
+    "options": [
+      "Adicionar mais instâncias EC2 ao backend e usar um Network Load Balancer para distribuir.",
+      "Inserir uma fila Amazon SQS entre o frontend e o backend, desacoplando a ingestão do processamento e permitindo que o backend consuma no seu próprio ritmo.",
+      "Configurar o Amazon API Gateway com throttling para rejeitar requisições excedentes.",
+      "Usar o Amazon Kinesis Data Firehose para gravar os pedidos diretamente no Amazon S3."
+    ],
+    "correct": 1,
+    "explanation": "SQS desacopla produtor e consumidor; os pedidos são enfileirados e o backend processa no ritmo que suporta, sem perda.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-3ff3550a",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Resilient Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação usa Amazon Aurora MySQL como banco de dados primário. O RTO exigido é de menos de 1 minuto para falhas na instância primária e o RPO deve ser próximo de zero. Qual configuração do Aurora atende?",
+    "options": [
+      "Criar snapshots automatizados a cada minuto e restaurar quando necessário.",
+      "Configurar Aurora com pelo menos uma réplica Aurora em outra AZ, que será automaticamente promovida em caso de falha da primária.",
+      "Habilitar o Aurora Serverless v2 para escalar automaticamente sem réplicas.",
+      "Configurar uma réplica de leitura entre regiões com promoção manual."
+    ],
+    "correct": 1,
+    "explanation": "Aurora Replica na mesma região em outra AZ oferece failover automático em menos de 30 segundos com RPO ~0 (armazenamento compartilhado).",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-ef7ef8e4",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Resilient Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma equipe precisa garantir que volumes EBS com dados críticos possam ser restaurados caso a AZ inteira fique indisponível. Os snapshots devem ser automatizados e as cópias antigas devem ser removidas após 30 dias. Qual serviço oferece essa funcionalidade gerenciada?",
+    "options": [
+      "Criar um script cron na instância EC2 que executa aws ec2 create-snapshot a cada 6 horas.",
+      "Usar o Amazon Data Lifecycle Manager (DLM) para criar políticas de snapshot automatizadas com retenção de 30 dias.",
+      "Configurar o AWS Backup apenas para RDS, pois o serviço não suporta volumes EBS.",
+      "Habilitar a replicação de EBS entre AZs nativamente pelo console do EC2."
+    ],
+    "correct": 1,
+    "explanation": "Amazon DLM automatiza criação e retenção de snapshots EBS com políticas baseadas em tags e períodos configuráveis.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-c2af3e49",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Resilient Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma empresa implantou sua infraestrutura usando AWS CloudFormation. Após meses, a equipe suspeita que recursos foram alterados manualmente fora do template. Qual recurso do CloudFormation permite identificar essas discrepâncias?",
+    "options": [
+      "Executar um changeset no stack e verificar se há mudanças pendentes.",
+      "Usar o recurso de Drift Detection do CloudFormation para comparar o estado atual dos recursos com a definição do template.",
+      "Deletar e recriar o stack para garantir conformidade com o template original.",
+      "Verificar o AWS CloudTrail para identificar todas as chamadas de API manuais feitas desde a criação do stack."
+    ],
+    "correct": 1,
+    "explanation": "CloudFormation Drift Detection compara o estado real dos recursos com a configuração declarada no template.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-ecca6680",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Resilient Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma empresa precisa de uma solução centralizada para gerenciar backups de Amazon EBS, RDS, DynamoDB, EFS e S3 com políticas de retenção e cópias entre regiões, tudo a partir de um único painel. Qual serviço usar?",
+    "options": [
+      "Amazon Data Lifecycle Manager com políticas para cada tipo de recurso individualmente.",
+      "AWS Backup com planos de backup centralizados, regras de retenção e cópias entre regiões.",
+      "AWS CloudFormation com templates que recriam recursos a partir de snapshots em caso de desastre.",
+      "Amazon S3 Cross-Region Replication para todos os serviços acima."
+    ],
+    "correct": 1,
+    "explanation": "AWS Backup oferece gerenciamento centralizado de backups para múltiplos serviços AWS com políticas de retenção e cópia entre regiões.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-ab390176",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Resilient Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma equipe deseja implantar novas versões de sua aplicação Elastic Beanstalk com zero downtime e a capacidade de reverter instantaneamente em caso de problemas. Qual estratégia de implantação atende?",
+    "options": [
+      "Implantação All at once para aplicar a mudança em todas as instâncias simultaneamente.",
+      "Implantação Rolling para atualizar instâncias em lotes sequenciais.",
+      "Implantação Blue/Green usando a funcionalidade de swap de URLs do Elastic Beanstalk para trocar entre ambientes.",
+      "Implantação Immutable que cria instâncias dentro do mesmo Auto Scaling Group existente."
+    ],
+    "correct": 2,
+    "explanation": "Blue/Green no Elastic Beanstalk cria um ambiente paralelo e permite swap de URL instantâneo, com rollback imediato.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-317fdb35",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Resilient Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma função AWS Lambda processa mensagens de uma fila SQS padrão. Ocasionalmente, mensagens com formato inválido causam falhas repetidas. Após múltiplas tentativas, essas mensagens bloqueiam o processamento de outras mensagens válidas. Qual solução resolve o problema?",
+    "options": [
+      "Configurar uma Dead-Letter Queue (DLQ) na fila SQS de origem para redirecionar mensagens que excedam o maxReceiveCount.",
+      "Aumentar o timeout de visibilidade da fila para 24 horas e processar manualmente.",
+      "Converter a fila SQS Standard para FIFO para garantir ordem de processamento.",
+      "Configurar o Lambda para ignorar exceções e sempre retornar sucesso."
+    ],
+    "correct": 0,
+    "explanation": "DLQ redireciona mensagens que falham repetidamente (após maxReceiveCount), desbloqueando o processamento normal.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-7317a735",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Resilient Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação containerizada no Amazon ECS com Fargate precisa distribuir tarefas de forma equilibrada entre duas AZs e garantir que, se uma AZ falhar, a aplicação mantenha capacidade suficiente. Qual configuração atende?",
+    "options": [
+      "Executar todas as tarefas Fargate em uma única AZ e criar um alarme CloudWatch para lançar tarefas na outra AZ em caso de falha.",
+      "Configurar o serviço ECS com sub-redes em duas AZs e definir a capacidade desejada suficiente para que metade das tarefas em cada AZ suportem a carga total.",
+      "Usar tarefas standalone (não gerenciadas por serviço ECS) distribuídas manualmente entre AZs.",
+      "Configurar o ECS com estratégia de posicionamento binpack em uma única AZ para maximizar a utilização."
+    ],
+    "correct": 1,
+    "explanation": "ECS Fargate distribui tarefas automaticamente entre sub-redes/AZs; dimensionar para que cada AZ suporte a carga total garante resiliência.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-ed04bf8f",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Resilient Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma startup precisa de uma estratégia de DR para sua aplicação crítica com RTO de 1 hora e RPO de 15 minutos, minimizando custos quando o ambiente de DR não está ativo. Qual estratégia de DR atende?",
+    "options": [
+      "Backup & Restore: fazer backups regulares e restaurar quando necessário.",
+      "Multi-Site Active/Active: manter infraestrutura completa em duas regiões processando tráfego.",
+      "Pilot Light: manter os componentes essenciais (banco de dados replicado) sempre ativos e provisionar o restante rapidamente em caso de desastre.",
+      "Warm Standby: manter uma cópia reduzida porém funcional do ambiente completo em outra região."
+    ],
+    "correct": 2,
+    "explanation": "Pilot Light mantém apenas os componentes core (ex: RDS replicado) ativos, com custo mínimo, e escala o restante no DR.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-bfadd092",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Resilient Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação gera logs de acesso no Amazon S3 que são analisados com frequência nos primeiros 30 dias, acessados raramente entre 30-90 dias e nunca após 1 ano. Qual configuração de ciclo de vida do S3 otimiza custos e disponibilidade?",
+    "options": [
+      "Manter todos os logs em S3 Standard permanentemente e deletar manualmente após 1 ano.",
+      "Mover para S3 Glacier Instant Retrieval após 1 dia e deletar após 1 ano.",
+      "Manter em S3 Standard por 30 dias, transicionar para S3 Standard-IA aos 30 dias, transicionar para S3 Glacier Flexible Retrieval aos 90 dias e expirar após 365 dias.",
+      "Usar S3 Intelligent-Tiering desde o início sem nenhuma regra de ciclo de vida."
+    ],
+    "correct": 2,
+    "explanation": "Regras de ciclo de vida com transições em 30d (Standard-IA), 90d (Glacier) e expiração em 365d otimizam custos por padrão de acesso.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-2b430f51",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Resilient Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma empresa está projetando uma arquitetura multi-região ativa-ativa para sua aplicação web. O banco de dados deve suportar escritas em ambas as regiões e o DNS deve distribuir o tráfego baseado na localização do usuário. Quais dois serviços implementam essa arquitetura? (Selecione DOIS.)",
+    "options": [
+      "Amazon DynamoDB Global Tables para replicação de dados ativa-ativa entre regiões.",
+      "Amazon RDS Multi-AZ para replicação de dados entre regiões.",
+      "Amazon Route 53 com roteamento baseado em latência e health checks para distribuição de tráfego.",
+      "AWS Direct Connect para conectar regiões entre si.",
+      "Amazon CloudFront com origin failover entre regiões sem Route 53."
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "DynamoDB Global Tables oferece escrita multi-região; Route 53 Latency-Based Routing direciona o tráfego à região mais próxima.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-169b29d6",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design High-Performing Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação web global serve conteúdo estático (imagens, CSS, JS) a partir de um bucket S3 em us-east-1. Usuários na Ásia e Europa relatam tempos de carregamento lentos. Qual solução melhora a performance global sem alterar a aplicação?",
+    "options": [
+      "Habilitar S3 Transfer Acceleration para o bucket e alterar todos os URLs do frontend.",
+      "Colocar o Amazon CloudFront como CDN na frente do bucket S3, cacheando o conteúdo nos edge locations globais.",
+      "Replicar o bucket S3 para regiões na Ásia e Europa e usar Route 53 Geolocation para direcionar os usuários.",
+      "Mover o bucket S3 para eu-central-1, que é mais central geograficamente."
+    ],
+    "correct": 1,
+    "explanation": "CloudFront cacheia conteúdo estático em edge locations globais, reduzindo a latência para usuários em qualquer região.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-71695bb2",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design High-Performing Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação de rede social realiza consultas de leitura intensiva ao Amazon DynamoDB para exibir perfis de usuários, gerando milhares de leituras por segundo e custos elevados de RCU. Os perfis raramente mudam. Qual solução reduz a latência e os custos de leitura?",
+    "options": [
+      "Aumentar as RCUs provisionadas para o triplo do valor atual.",
+      "Implementar o Amazon DynamoDB Accelerator (DAX) como camada de cache in-memory na frente do DynamoDB.",
+      "Migrar o DynamoDB para Amazon RDS Aurora para aproveitar o cache de consultas nativo.",
+      "Configurar o DynamoDB Streams para replicar leituras em um cluster ElastiCache manualmente."
+    ],
+    "correct": 1,
+    "explanation": "DAX é um cache in-memory totalmente compatível com DynamoDB que reduz latência para microsegundos e alivia RCUs.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-67a34e7f",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design High-Performing Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação de banco de dados de alto desempenho em uma instância EC2 requer IOPS consistentes de 64.000 e throughput de 1.000 MiB/s para seu volume de dados. Qual tipo de volume EBS atende?",
+    "options": [
+      "gp3 (General Purpose SSD) com IOPS padrão.",
+      "st1 (Throughput Optimized HDD) para workloads sequenciais.",
+      "io2 Block Express (Provisioned IOPS SSD) com IOPS e throughput provisionados conforme necessário.",
+      "gp2 (General Purpose SSD) com créditos de burst."
+    ],
+    "correct": 2,
+    "explanation": "io2 Block Express suporta até 256.000 IOPS e 4.000 MiB/s, atendendo workloads de banco de dados de alto desempenho.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-8b571be8",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design High-Performing Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação web armazena sessões de usuário em Amazon RDS, causando gargalo nas consultas de leitura/escrita durante picos. As sessões expiram após 30 minutos e não exigem durabilidade permanente. Qual solução melhora o desempenho?",
+    "options": [
+      "Converter o RDS para Multi-AZ e distribuir leituras nas réplicas.",
+      "Migrar o armazenamento de sessões para o Amazon ElastiCache para Redis, utilizando TTL para expiração automática.",
+      "Aumentar o tipo de instância do RDS e habilitar read replicas em três AZs.",
+      "Usar o Amazon S3 com política de expiração de objetos para armazenar as sessões."
+    ],
+    "correct": 1,
+    "explanation": "ElastiCache Redis oferece latência de sub-milissegundos para dados de sessão com TTL nativo para expiração automática.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-b15fc718",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design High-Performing Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma plataforma de IoT ingere milhões de eventos por segundo de sensores distribuídos globalmente. Os dados devem ser processados em tempo real com ordenação por dispositivo e disponíveis para análise em menos de 5 segundos. Qual serviço de ingestão atende?",
+    "options": [
+      "Amazon SQS FIFO com múltiplas filas, uma por dispositivo.",
+      "Amazon Kinesis Data Firehose com entrega direta ao S3.",
+      "Amazon Kinesis Data Streams com chave de partição baseada no ID do dispositivo para garantir ordenação.",
+      "Amazon SNS com tópico FIFO para distribuição ordenada."
+    ],
+    "correct": 2,
+    "explanation": "Kinesis Data Streams processa milhões de registros/s em tempo real com ordenação por shard baseada na chave de partição.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-abbb6535",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design High-Performing Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma API REST recebe carga variável entre 100 e 50.000 requisições por segundo. O backend é uma função Lambda com latência média de 200ms. A empresa não quer gerenciar servidores e precisa de throttling e caching integrados. Qual serviço posicionar na frente do Lambda?",
+    "options": [
+      "Application Load Balancer (ALB) com Lambda como alvo registrado.",
+      "Amazon API Gateway REST API com caching habilitado e limites de throttling configurados por estágio.",
+      "Amazon CloudFront com Lambda@Edge para processar requisições diretamente nos edge locations.",
+      "Network Load Balancer (NLB) com endpoint VPC Link para o Lambda."
+    ],
+    "correct": 1,
+    "explanation": "API Gateway REST API oferece throttling nativo, caching de respostas por estágio e integração direta com Lambda sem gerenciar servidores.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-431cb7e5",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design High-Performing Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma empresa de mídia precisa transferir vídeos de 10 GB de escritórios em São Paulo e Tóquio para um bucket S3 centralizado em us-east-1. Os uploads via internet estão lentos e instáveis. Qual recurso do S3 melhora a velocidade de transferência?",
+    "options": [
+      "Habilitar versionamento no bucket para melhorar a integridade das transferências.",
+      "Configurar multipart upload sem nenhum recurso adicional.",
+      "Habilitar S3 Transfer Acceleration no bucket, que utiliza os edge locations do CloudFront para acelerar uploads.",
+      "Criar buckets regionais em sa-east-1 e ap-northeast-1 e configurar Cross-Region Replication para us-east-1."
+    ],
+    "correct": 2,
+    "explanation": "S3 Transfer Acceleration roteia uploads pelos edge locations do CloudFront, otimizando o caminho de rede para transferências de longa distância.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-a625674e",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design High-Performing Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação de HPC (computação de alto desempenho) requer comunicação de baixa latência entre instâncias EC2 para processamento paralelo MPI. Qual recurso do EC2 garante a menor latência de rede entre instâncias?",
+    "options": [
+      "Usar instâncias com Enhanced Networking habilitado em AZs diferentes para redundância.",
+      "Usar um Cluster Placement Group para posicionar instâncias próximas no mesmo rack com rede de alta largura de banda.",
+      "Usar um Spread Placement Group para distribuir instâncias em hardware distinto.",
+      "Usar um Partition Placement Group com uma única partição para agrupar instâncias."
+    ],
+    "correct": 1,
+    "explanation": "Cluster Placement Group posiciona instâncias próximas fisicamente no mesmo rack, otimizando latência para workloads HPC/MPI.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-a3a19fa6",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design High-Performing Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação de relatórios executa consultas analíticas pesadas em um Amazon RDS PostgreSQL, degradando o desempenho das transações OLTP. Quais duas ações melhoram o desempenho geral? (Selecione DUAS.)",
+    "options": [
+      "Criar réplicas de leitura do RDS e direcionar consultas analíticas exclusivamente para as réplicas.",
+      "Converter o RDS para instância Reserved para melhorar o throughput.",
+      "Implementar o Amazon ElastiCache para cachear os resultados das consultas analíticas mais frequentes.",
+      "Mover o banco de dados para Amazon DynamoDB para escalar horizontalmente.",
+      "Habilitar Multi-AZ no RDS para distribuir a carga de leitura."
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Read Replicas isolam consultas analíticas do primário OLTP; ElastiCache reduz consultas repetitivas no banco.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-b71324d4",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design High-Performing Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação de jogos multiplayer global precisa direcionar jogadores ao servidor regional com menor latência e manter IP estático para configuração de firewall dos jogadores. Qual serviço atende?",
+    "options": [
+      "Amazon CloudFront com origin failover para servidores regionais.",
+      "AWS Global Accelerator, que fornece IPs estáticos anycast e direciona tráfego ao endpoint regional com melhor desempenho.",
+      "Amazon Route 53 Geoproximity Routing com bias para cada região.",
+      "Elastic Load Balancer com Cross-Zone Load Balancing habilitado em todas as regiões."
+    ],
+    "correct": 1,
+    "explanation": "Global Accelerator oferece IPs estáticos anycast + roteamento inteligente baseado em latência para endpoints regionais.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-0070a2bf",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design High-Performing Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação de machine learning usa centenas de instâncias EC2 que precisam acessar simultaneamente o mesmo conjunto de dados de treinamento de 500 GB com alta throughput. Qual serviço de armazenamento atende?",
+    "options": [
+      "Amazon EBS gp3 com volume compartilhado entre instâncias usando EBS Multi-Attach.",
+      "Amazon S3 com leituras paralelas usando multipart download.",
+      "Amazon EFS no modo de desempenho Max I/O, montado em todas as instâncias via NFS.",
+      "Instância EC2 com volume de instância local (instance store) copiando dados via rsync."
+    ],
+    "correct": 2,
+    "explanation": "EFS Max I/O suporta milhares de conexões simultâneas com throughput agregado escalável, ideal para ML distribuído.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-427a3be3",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design High-Performing Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação de processamento de pagamentos exige que mensagens sejam processadas exatamente uma vez e na ordem em que foram enviadas, agrupadas por ID de transação. Qual tipo de fila Amazon SQS atende?",
+    "options": [
+      "Amazon SQS Standard com deduplicação baseada no conteúdo da mensagem.",
+      "Amazon SQS Standard com visibilidade de timeout de 0 segundos para processamento imediato.",
+      "Amazon SQS FIFO com MessageGroupId baseado no ID da transação e deduplicação habilitada.",
+      "Amazon SQS Standard com DLQ para reprocessar mensagens duplicadas."
+    ],
+    "correct": 2,
+    "explanation": "SQS FIFO garante ordenação FIFO por MessageGroupId e processamento exactly-once com deduplicação nativa.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-7b195382",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design High-Performing Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma empresa precisa orquestrar um pipeline de processamento de dados com múltiplas etapas: validação, transformação, enriquecimento e carga. Cada etapa é uma função Lambda. Se uma etapa falhar, o pipeline deve executar uma lógica de compensação. Qual serviço usar?",
+    "options": [
+      "Amazon EventBridge com regras encadeadas para cada etapa.",
+      "AWS Step Functions com máquina de estados usando tratamento de erros (Catch/Retry) e estados de compensação.",
+      "Amazon SQS com múltiplas filas encadeadas via Lambda triggers.",
+      "AWS Glue Workflow com jobs ETL para cada etapa."
+    ],
+    "correct": 1,
+    "explanation": "Step Functions orquestra funções Lambda com estados, tratamento de erros (Catch/Retry), compensação e visualização do fluxo.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-4bce6764",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design High-Performing Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma equipe de dados precisa executar consultas SQL ad hoc sobre terabytes de logs JSON armazenados no Amazon S3 sem provisionar infraestrutura de banco de dados. Os resultados devem estar disponíveis em segundos. Qual serviço usar?",
+    "options": [
+      "Amazon Redshift Spectrum com cluster Redshift provisionado dedicado.",
+      "Amazon Athena, que executa consultas SQL diretamente sobre dados no S3 usando um modelo serverless pay-per-query.",
+      "Amazon EMR com cluster Spark temporário para cada consulta.",
+      "Amazon RDS importando os arquivos JSON com a função COPY e executando consultas SQL."
+    ],
+    "correct": 1,
+    "explanation": "Athena é serverless e executa consultas SQL diretamente no S3 com pagamento por dados escaneados, sem infraestrutura para gerenciar.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-b13a20b5",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design High-Performing Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação web em um Auto Scaling Group atrás de um ALB precisa manter a utilização média de CPU das instâncias em 60%. A configuração deve ser simples e ajustar automaticamente a capacidade. Qual tipo de política de Auto Scaling usar?",
+    "options": [
+      "Política de Simple Scaling com um alarme CloudWatch para escalar quando CPU > 60% e outro para escalar quando CPU < 40%.",
+      "Política de Target Tracking Scaling configurada para manter a métrica de utilização média de CPU em 60%.",
+      "Política de Step Scaling com múltiplos degraus baseados em faixas de CPU.",
+      "Política de Scheduled Scaling com horários fixos baseados em padrões históricos de tráfego."
+    ],
+    "correct": 1,
+    "explanation": "Target Tracking ajusta automaticamente a capacidade para manter a métrica no valor alvo configurado, sendo a mais simples de configurar.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-c2eea8dc",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design High-Performing Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação serverless usa API Gateway + Lambda + DynamoDB. Durante picos, os clientes recebem erros 429 (Too Many Requests) do Lambda. Quais duas ações ajudam a aliviar o problema? (Selecione DUAS.)",
+    "options": [
+      "Solicitar aumento do limite de execuções concorrentes do Lambda via Service Quotas.",
+      "Habilitar Provisioned Concurrency no Lambda para manter instâncias pré-inicializadas.",
+      "Converter o DynamoDB para modo on-demand para aumentar a concorrência do Lambda.",
+      "Substituir o API Gateway REST por HTTP API para remover o limite de throttling.",
+      "Mover o Lambda para dentro de uma VPC para aumentar a largura de banda disponível."
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Aumentar o limite de concorrência resolve throttling; Provisioned Concurrency elimina cold starts e garante capacidade reservada.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-d0c308ce",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Cost-Optimized Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma empresa de renderização de vídeo executa jobs de processamento que podem ser interrompidos e retomados. Os jobs rodam em instâncias EC2 por 2-6 horas e representam 70% dos custos de computação. Qual modelo de compra reduz significativamente os custos?",
+    "options": [
+      "On-Demand Instances com Compute Savings Plans de 3 anos.",
+      "Reserved Instances Convertíveis de 1 ano para o tipo de instância usado.",
+      "Spot Instances com estratégia de diversificação de tipos de instância e gerenciamento de interrupção.",
+      "Dedicated Hosts com reserva de capacidade em uma única AZ."
+    ],
+    "correct": 2,
+    "explanation": "Spot Instances oferecem até 90% de desconto; workloads tolerantes a interrupção com diversificação de tipos maximizam a economia.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-0a77237b",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Cost-Optimized Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma empresa opera 50 instâncias EC2 de mesmo tipo 24/7 durante todo o ano para uma aplicação de produção estável. O contrato permite compromisso de 3 anos. Qual modelo de compra oferece a maior economia?",
+    "options": [
+      "Spot Instances com estratégia de Spot Fleet para manter capacidade.",
+      "Reserved Instances Standard All Upfront de 3 anos para o tipo de instância utilizado.",
+      "On-Demand Instances com desconto por volume automático.",
+      "Compute Savings Plans de 1 ano sem pagamento adiantado."
+    ],
+    "correct": 1,
+    "explanation": "Reserved Instances Standard All Upfront de 3 anos oferece o maior desconto (até 72%) para carga estável e previsível.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-570d3853",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Cost-Optimized Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma empresa armazena milhões de objetos no Amazon S3 com padrões de acesso imprevisíveis. Alguns objetos são acessados frequentemente por semanas e depois raramente. A equipe não consegue definir regras de ciclo de vida precisas. Qual classe de armazenamento otimiza custos automaticamente?",
+    "options": [
+      "S3 Standard com regras de ciclo de vida manuais para Standard-IA após 30 dias.",
+      "S3 Intelligent-Tiering, que move automaticamente objetos entre camadas de acesso frequente e infrequente baseado em padrões de acesso observados.",
+      "S3 One Zone-IA para todos os objetos, pois é mais barato que Standard.",
+      "S3 Glacier Instant Retrieval para todos os objetos com política de restauração automática."
+    ],
+    "correct": 1,
+    "explanation": "S3 Intelligent-Tiering monitora padrões de acesso e move objetos automaticamente entre camadas sem custos de recuperação.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-0bec6b8e",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Cost-Optimized Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma empresa usa diversos tipos de instâncias EC2 e Fargate em várias regiões. Deseja obter economias sem se comprometer com tipos específicos de instância ou região. Qual plano de economia oferece essa flexibilidade?",
+    "options": [
+      "EC2 Instance Savings Plans aplicados a um tipo de instância específico em uma região.",
+      "Compute Savings Plans, que se aplicam a qualquer uso de EC2, Fargate e Lambda independentemente de tipo, família, região ou sistema operacional.",
+      "Reserved Instances Convertíveis que permitem troca de tipo de instância.",
+      "Spot Savings Plans com compromisso de uso mínimo por hora."
+    ],
+    "correct": 1,
+    "explanation": "Compute Savings Plans oferecem flexibilidade máxima: aplicam-se a EC2 (qualquer tipo/região), Fargate e Lambda.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-544d0fdd",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Cost-Optimized Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação multi-região processa dados entre instâncias EC2 na mesma AZ e transfere resultados para um bucket S3 na mesma região. A equipe quer minimizar custos de transferência de dados. Qual afirmação sobre custos de transferência é correta?",
+    "options": [
+      "Transferência de dados entre instâncias EC2 em diferentes AZs na mesma região é gratuita.",
+      "Transferência de dados entre instâncias EC2 na mesma AZ usando endereço IP privado é gratuita, e transferência do EC2 para S3 na mesma região também é gratuita.",
+      "Toda transferência de dados dentro da AWS é cobrada, independentemente da AZ ou região.",
+      "Transferência de dados de saída para a internet é gratuita até 1 TB por mês para todas as contas."
+    ],
+    "correct": 1,
+    "explanation": "Tráfego intra-AZ (IP privado) é gratuito; EC2→S3 na mesma região é gratuito; tráfego inter-AZ tem custo.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-807a21da",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Cost-Optimized Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma equipe de engenharia recebe recomendações do AWS Cost Explorer de que suas instâncias EC2 estão superdimensionadas, operando a 10-15% de CPU. Qual serviço fornece recomendações detalhadas de right-sizing com estimativa de economia?",
+    "options": [
+      "AWS Trusted Advisor com verificação de instâncias ociosas.",
+      "AWS Compute Optimizer, que analisa métricas de utilização e recomenda tipos de instância otimizados com estimativas de economia.",
+      "Amazon CloudWatch Dashboards com alertas de baixa utilização.",
+      "AWS Config com regras de conformidade para tipos de instância permitidos."
+    ],
+    "correct": 1,
+    "explanation": "AWS Compute Optimizer usa ML para analisar métricas e recomendar tipos de instância ideais com estimativas de economia.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-6778b782",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Cost-Optimized Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma startup quer reduzir custos de sua arquitetura web tradicional (EC2 + RDS) para uma aplicação com tráfego variável e períodos de inatividade. Quais duas mudanças geram maior economia? (Selecione DUAS.)",
+    "options": [
+      "Migrar o backend de instâncias EC2 para AWS Lambda para pagar apenas pelo tempo de execução.",
+      "Converter o RDS Multi-AZ para RDS Single-AZ e usar backups diários para DR.",
+      "Substituir o RDS provisionado por Aurora Serverless v2 para escalar automaticamente baseado na demanda.",
+      "Substituir o ALB por um Classic Load Balancer para reduzir custos de balanceamento.",
+      "Mover todos os dados do RDS para o Amazon S3 e consultar com Athena."
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Lambda (paga-por-uso) + Aurora Serverless v2 (escala automática para zero) eliminam custos de capacidade ociosa.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-23d4b7d4",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Cost-Optimized Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma empresa está migrando workloads de computação intensiva de instâncias x86 para a AWS. Os benchmarks mostram que a aplicação é compatível com ARM. Qual família de instâncias EC2 oferece a melhor relação preço-desempenho?",
+    "options": [
+      "Instâncias M5 baseadas em processadores Intel Xeon.",
+      "Instâncias C5 otimizadas para computação com processadores Intel.",
+      "Instâncias baseadas em processadores AWS Graviton3 (como C7g ou M7g), que oferecem até 40% melhor preço-desempenho que equivalentes x86.",
+      "Instâncias T3 burstable com créditos de CPU para economia."
+    ],
+    "correct": 2,
+    "explanation": "Instâncias Graviton3 (ARM) oferecem até 40% melhor preço-desempenho que x86 equivalentes para workloads compatíveis.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-6c1affeb",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Cost-Optimized Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma empresa de compliance precisa reter 50 TB de registros regulatórios por 10 anos. Os dados são acessados no máximo uma vez por ano para auditorias, com tempo de recuperação aceitável de 12 horas. Qual classe de armazenamento S3 é mais econômica?",
+    "options": [
+      "S3 Glacier Instant Retrieval para acesso em milissegundos.",
+      "S3 Glacier Deep Archive, que oferece o menor custo de armazenamento do S3 com recuperação em até 12 horas.",
+      "S3 Standard-IA para acesso infrequente com recuperação imediata.",
+      "S3 One Zone-IA para armazenamento de baixo custo em uma única AZ."
+    ],
+    "correct": 1,
+    "explanation": "S3 Glacier Deep Archive é a opção mais barata do S3, ideal para dados acessados raramente com SLA de recuperação de até 12h.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-00981adc",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Cost-Optimized Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma aplicação usa um NAT Gateway em uma única AZ para permitir que instâncias EC2 em sub-redes privadas em três AZs acessem a internet. A fatura mostra custos altos de transferência de dados inter-AZ pelo NAT Gateway. Qual otimização reduz esses custos?",
+    "options": [
+      "Substituir o NAT Gateway por uma instância EC2 NAT para reduzir custos de processamento.",
+      "Configurar um Internet Gateway e mover as instâncias para sub-redes públicas.",
+      "Criar um NAT Gateway em cada AZ e configurar as tabelas de rota para que cada sub-rede use o NAT Gateway de sua própria AZ.",
+      "Usar VPC Endpoints Gateway para todo o tráfego de internet das instâncias."
+    ],
+    "correct": 2,
+    "explanation": "NAT Gateway por AZ elimina custos de transferência inter-AZ, pois cada sub-rede usa o NAT Gateway local.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-9370783f",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Cost-Optimized Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "Uma função Lambda processa eventos do S3 e executa em média 500ms por invocação. A memória alocada é 1024 MB, mas o CloudWatch mostra que o uso máximo de memória é de 180 MB. Como reduzir custos sem degradar o desempenho?",
+    "options": [
+      "Aumentar a memória para 2048 MB para que a função execute mais rápido e seja cobrada por menos tempo.",
+      "Converter a função Lambda para uma instância EC2 t3.micro rodando 24/7.",
+      "Usar o AWS Lambda Power Tuning para encontrar a configuração ideal de memória que minimize custo x duração.",
+      "Habilitar Provisioned Concurrency para reduzir o custo por invocação."
+    ],
+    "correct": 2,
+    "explanation": "Lambda Power Tuning testa diferentes configurações de memória e encontra o ponto ideal de custo vs. desempenho.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
+  },
+  {
+    "questionId": "saa-c03-63b5d1c8",
+    "certId": "saa-c03",
+    "examCode": "AWS Certified Solutions Architect - Associate",
+    "version": "1.0",
+    "domain": "Design Cost-Optimized Architectures",
+    "difficulty": "hard",
+    "services": [
+      {
+        "service_id": "amazon-web-services",
+        "service_name": "Amazon Web Services",
+        "service_slug": "amazon-web-services"
+      }
+    ],
+    "tags": [
+      "language:en",
+      "source:simulado-avancado-saa"
+    ],
+    "question": "O CFO solicita visibilidade detalhada de custos AWS por equipe e projeto, além de alertas quando os gastos ultrapassarem limites definidos. Quais duas ferramentas atendem? (Selecione DUAS.)",
+    "options": [
+      "AWS Cost Explorer com filtros por tags de alocação de custos (cost allocation tags) para visualizar gastos por equipe e projeto.",
+      "AWS Budgets com alertas de limite configurados para notificar via SNS quando os gastos excederem valores definidos.",
+      "AWS CloudTrail para rastrear chamadas de API de criação de recursos e estimar custos.",
+      "Amazon QuickSight conectado ao S3 para criar dashboards de custo personalizados sem dados do Cost Explorer.",
+      "AWS Organizations com SCPs para impedir que equipes ultrapassem limites de gastos."
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Cost Explorer com tags de alocação oferece visibilidade por dimensão; AWS Budgets envia alertas de limites de gastos.",
+    "reference_url": "",
+    "validation": {
+      "status": "validated",
+      "validatedAt": "2026-12-15T12:00:00.000Z",
+      "validatorVersion": "1.0",
+      "createdBy": "A3 Cloud Academy"
+    }
   }
 ]
